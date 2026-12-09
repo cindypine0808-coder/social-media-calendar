@@ -1,7 +1,7 @@
 const PLAN = {
   "title": "Marketing Campaign",
   "subtitle": "What's SSF + NSCA Promotion + Jason IP",
-  "source": "ClickUp auto-sync · public drag-drop 25/11/2026 · C03 reschedule 24/11/2026",
+  "source": "ClickUp auto-sync · public drag-drop 09/12/2026 · C03 reschedule 24/11/2026",
   "timezone": "Asia/Hong_Kong",
   "dateRange": "2026-09-21 – 2027-03-21",
   "note": "Campaign 01 只顯示 R5 起（含 EP）。Campaign 02 含 EP1 / EP2。日期以 ClickUp description 為主；ClickUp 寫 1–2 月但早於交片日的發佈年會調到翌年。月曆另標香港公眾假期及 2027 NSCA CPT / CSCS 上課日。",
@@ -101,8 +101,8 @@ const PLAN = {
       "purpose": "突出翻新前/後設施對比",
       "hook": "30秒帶你睇翻新後Studio轉變",
       "shooting": "2026-10-22",
-      "submission": "2026-12-01",
-      "publish": "2026-12-09",
+      "submission": "2026-12-11",
+      "publish": "2026-12-16",
       "note": "",
       "url": "https://sharing.clickup.com/25623340/t/h/z94x8e3ame/KELEM2HV2WFDWMA"
     },
@@ -277,8 +277,8 @@ const PLAN = {
       "purpose": "",
       "hook": "",
       "shooting": "2026-11-08",
-      "submission": "2026-11-29",
-      "publish": "2026-12-13",
+      "submission": "2026-12-01",
+      "publish": "2026-12-06",
       "note": "",
       "url": "https://sharing.clickup.com/25623340/t/h/z94x8e3amg/EY1ML8HT56DRLRM",
       "shootingDates": [
@@ -329,7 +329,7 @@ const PLAN = {
       "purpose": "從應屆學生角度解釋NSCA課程的價值",
       "hook": "CSCS刷新咗我對XXX嘅認知（訪問啊妹 @vaniescheung 因應訪問內容再作調整）",
       "shooting": "2026-11-26",
-      "submission": "2026-12-21",
+      "submission": "2026-12-28",
       "publish": "2027-01-06",
       "note": "",
       "url": "https://sharing.clickup.com/25623340/t/h/z94x8e26n6/EY1ML8HT56DRLRM"
@@ -346,7 +346,7 @@ const PLAN = {
       "hook": "",
       "shooting": "2026-11-11",
       "submission": "2026-11-10",
-      "publish": "2026-12-16",
+      "publish": "2026-12-20",
       "note": "發佈年已按交片日調整為翌年。 拍攝日已改為月曆佔位（ClickUp 拍攝日已過）。",
       "url": "https://sharing.clickup.com/25623340/t/h/z94x8ec8fq/EY1ML8HT56DRLRM"
     },
@@ -362,7 +362,7 @@ const PLAN = {
       "hook": "",
       "shooting": "2026-11-11",
       "submission": "2026-11-10",
-      "publish": "2026-12-20",
+      "publish": "2026-12-21",
       "note": "發佈年已按交片日調整為翌年。 拍攝日已改為月曆佔位（ClickUp 拍攝日已過）。",
       "url": "https://sharing.clickup.com/25623340/t/h/z94x8ec8fr/EY1ML8HT56DRLRM"
     },
