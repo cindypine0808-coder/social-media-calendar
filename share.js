@@ -1,5 +1,5 @@
 window.CALENDAR_SHARED_OVERRIDES = {
-  "updatedAt": "2026-12-09T06:52:00.000Z",
+  "updatedAt": "2026-12-11T07:27:00.000Z",
   "dates": {
     "z94x8e3amc": {
       "publish": "2026-11-25"
@@ -9,8 +9,8 @@ window.CALENDAR_SHARED_OVERRIDES = {
       "publish": "2027-03-21"
     },
     "z94x8e3ame": {
-      "submission": "2026-12-11",
-      "publish": "2026-12-16"
+      "submission": "2026-12-28",
+      "publish": "2027-01-06"
     },
     "z94x8e3amd": {
       "publish": "2026-12-02"
@@ -49,8 +49,8 @@ window.CALENDAR_SHARED_OVERRIDES = {
       "submission": "2026-11-29"
     },
     "z94x8e26n6": {
-      "publish": "2027-01-06",
-      "submission": "2026-12-28"
+      "publish": "2026-12-16",
+      "submission": "2026-12-11"
     },
     "z94x8ec8eh": {
       "publish": "2027-02-17",
